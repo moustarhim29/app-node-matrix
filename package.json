@@ -1,0 +1,24 @@
+{
+  "name": "app-node-matrix",
+  "version": "1.0.0",
+  "description": "app-node-matrix",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moustarhim29/app-node-matrix.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/moustarhim29/app-node-matrix/issues"
+  },
+  "homepage": "https://github.com/moustarhim29/app-node-matrix#readme",
+  "devDependencies": {
+    "jest": "^30.3.0"
+  }
+}
